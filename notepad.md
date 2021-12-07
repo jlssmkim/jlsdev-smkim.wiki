@@ -17,3 +17,7 @@ SELECT REGEXP_REPLACE(
 <br style=""background-color: rgb(255, 255, 255);""><p class=""p1"" style=""background-color: rgb(255, 255, 255);""><2. 애로사항 및 해결책><span class=""Apple-converted-space""></span></p><p class=""p1"" style=""background-color: rgb(255, 255, 255);"">없음<span class=""Apple-converted-space""></span></p><br style=""background-color: rgb(255, 255, 255);""><p class=""p1"" style=""background-color: rgb(255, 255, 255);""><3. 기타전달사항></p><br style=""background-color: rgb(255, 255, 255);""><p class=""p1"" style=""background-color: rgb(255, 255, 255);"">카니발 전달, 간담회 참석여부 확정</p>'
  AS AA
 FROM DUAL
+
+
+
+SELECT REGEXP_REPLACE(column, '<[^>]*>|\&([^;])*;', '')  FROM dual
